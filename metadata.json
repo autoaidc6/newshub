@@ -1,0 +1,6 @@
+{
+  "name": "Live News Pulse",
+  "description": "A professional news aggregator featuring real-time RSS feeds, breaking news alerts, and local weather updates.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
